@@ -124,7 +124,7 @@ Sales-Dashboard/
 
 ## Dashboard Preview
 
-(Add your dashboard screenshot here)
+https://github.com/sharangpawar445-da/Sales_analysis_Dashboards/blob/main/Sales%20Performance%20Dashboard.png
 
 ---
 
